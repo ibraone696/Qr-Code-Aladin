@@ -1,0 +1,7 @@
+{
+  "name": "Aladin QR CODE",
+  "description": "Un générateur de codes QR professionnel et élégant avec des fonctionnalités intelligentes. Personnalisez, prévisualisez et téléchargez vos codes QR en haute qualité PNG.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

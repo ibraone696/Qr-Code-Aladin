@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aladin QR CODE - Générateur Professionnel Intelligent</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --primary-dark: #4338ca;
+        }
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #f8fafc; 
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        .dark body {
+            background-color: #020617;
+        }
+        .font-poppins { font-family: 'Poppins', sans-serif; }
+        
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none; height: 24px; width: 24px; border-radius: 50%; background: var(--primary);
+            cursor: pointer; box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.4); margin-top: -10px; border: 3px solid white; transition: all 0.2s ease;
+        }
+        input[type=range]::-webkit-slider-thumb:hover { transform: scale(1.15); box-shadow: 0 10px 20px -3px rgba(79, 70, 229, 0.6); }
+        
+        @keyframes digital-rebuild {
+            0% { transform: scale(0.97); filter: brightness(1.3) contrast(1.1) blur(1px); opacity: 0.7; }
+            100% { transform: scale(1); filter: brightness(1) contrast(1) blur(0px); opacity: 1; }
+        }
+        .animate-rebuild { animation: digital-rebuild 0.5s cubic-bezier(0.17, 0.67, 0.83, 0.67); }
+        
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 20px; border: 3px solid transparent; background-clip: content-box; }
+        .dark ::-webkit-scrollbar-thumb { background: #334155; border: 3px solid transparent; background-clip: content-box; }
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .dark .glass {
+            background: rgba(15, 23, 42, 0.8);
+        }
+        
+        .animate-gradient-x {
+            background-size: 200% 200%;
+            animation: gradient-move 8s ease infinite;
+        }
+        @keyframes gradient-move {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "qr-code-styling": "https://esm.sh/qr-code-styling@1.6.0-rc.1",
+    "jszip": "https://esm.sh/jszip@3.10.1",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2.39.7"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
